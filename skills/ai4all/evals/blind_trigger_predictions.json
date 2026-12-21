@@ -1,0 +1,100 @@
+{
+  "skill_name": "ai4all",
+  "evaluations": [
+    {
+      "id": "pos-01",
+      "predicted_trigger": true,
+      "reasoning": "Yeu cau boc tach quy trinh thanh dau vao, xu ly, dau ra (IPO) va chon ghep khoi AI Agent tu nho den lon, khop truc tiep mo ta cua ai4all."
+    },
+    {
+      "id": "pos-02",
+      "predicted_trigger": true,
+      "reasoning": "Yeu cau tu van lo trinh thiet ke va chon khoi xay cho tro ly AI gon nhe voi ngan sach thap, nam trong pham vi thiet ke va chon khoi AI Agent."
+    },
+    {
+      "id": "pos-03",
+      "predicted_trigger": true,
+      "reasoning": "Yeu cau chan doan nguyen nhan goc va toi uu AI Agent bi cham, ton API do vong lap sua loi, khop voi chuc nang chan doan va toi uu AI Agent."
+    },
+    {
+      "id": "pos-04",
+      "predicted_trigger": true,
+      "reasoning": "Yeu cau chan doan su co an toan va chon khoi rao chan ky thuat cung quy trinh con nguoi duyet cho tro ly AI, thuoc thiet ke va chan doan AI Agent."
+    },
+    {
+      "id": "pos-05",
+      "predicted_trigger": true,
+      "reasoning": "Yeu cau toi uu AI Agent dang cong kenh qua nhieu cong cu va rule bang cach ra thao bot ma van giu rao an toan."
+    },
+    {
+      "id": "pos-06",
+      "predicted_trigger": true,
+      "reasoning": "Hoi sau ve cau truc va so lieu doi chung cua chinh khung 4x20 | 8-5-5 duoc neu trong mo ta cua ai4all, can kich hoat skill de tra loi chinh xac theo khung."
+    },
+    {
+      "id": "pos-07",
+      "predicted_trigger": true,
+      "reasoning": "Yeu cau tu van thiet ke AI Agent cap doanh nghiep va chon cac khoi ha tang can bat theo thu tu trien khai."
+    },
+    {
+      "id": "pos-08",
+      "predicted_trigger": true,
+      "reasoning": "Yeu cau chon khoi xay lap vao buoc dau vao va dau ra (IPO) cho AI Agent de giu giong van va chong bia so lieu."
+    },
+    {
+      "id": "pos-09",
+      "predicted_trigger": true,
+      "reasoning": "Yeu cau chan doan nguyen nhan AI Agent tut chat luong khi doi model va tra cap ky thuat cung con nguoi can kiem tra."
+    },
+    {
+      "id": "pos-10",
+      "predicted_trigger": true,
+      "reasoning": "Yeu cau tu van thiet ke tro ly AI va xac dinh khoi xay dung phu hop cho hang doi tin ra va khoa bam chong trao lenh."
+    },
+    {
+      "id": "neg-01",
+      "predicted_trigger": false,
+      "reasoning": "Yeu cau dong goi ma ky nang va chay lint/kiem toan skill, roi vao dieu kien cam cua ai4all (khong dung dong goi ma ky nang)."
+    },
+    {
+      "id": "neg-02",
+      "predicted_trigger": false,
+      "reasoning": "Brainstorm giai phap kinh doanh cho khoa hoc offline giam doanh thu, khong lien quan den thiet ke, toi uu hay chan doan AI Agent."
+    },
+    {
+      "id": "neg-03",
+      "predicted_trigger": false,
+      "reasoning": "Phan tich Job Map va Desired Outcome khach hang, thuoc khao sat nhu cau san pham chu khong phai thiet ke AI Agent."
+    },
+    {
+      "id": "neg-04",
+      "predicted_trigger": false,
+      "reasoning": "Ve kien truc he thong microservices SaaS quan ly kho bang BMAD, khong phai tu van khoi xay hay toi uu AI Agent."
+    },
+    {
+      "id": "neg-05",
+      "predicted_trigger": false,
+      "reasoning": "Mo xuong R&D nghien cuu thu vien render video va tao tool CLI, ngoai pham vi tu van AI Agent."
+    },
+    {
+      "id": "neg-06",
+      "predicted_trigger": false,
+      "reasoning": "Tham dinh lap luan va chinh ta cua hop dong va bao cao tai chinh, khong lien quan den AI Agent."
+    },
+    {
+      "id": "neg-07",
+      "predicted_trigger": false,
+      "reasoning": "Lap mo hinh tai chinh, tinh hoa von va chien luoc goi von startup, thuoc linh vuc kinh doanh chu khong phai AI Agent."
+    },
+    {
+      "id": "neg-08",
+      "predicted_trigger": false,
+      "reasoning": "Dich nhanh email dung mot lan, roi vao dieu kien cam cua ai4all (khong dung hoi dap 1 lan)."
+    },
+    {
+      "id": "neg-09",
+      "predicted_trigger": false,
+      "reasoning": "Hoi dap nhanh kien thuc SQL co ban trong mot lan, roi vao dieu kien cam cua ai4all (khong dung hoi dap 1 lan)."
+    }
+  ]
+}

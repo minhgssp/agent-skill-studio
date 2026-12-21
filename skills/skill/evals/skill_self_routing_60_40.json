@@ -1,0 +1,26 @@
+{
+  "skill_name": "skill",
+  "split_ratio": "60/40",
+  "cases": [
+    {"id": "S-TR-01", "split": "train", "expected_trigger": true, "type": "natural_intent", "query": "Mình muốn biến quy trình nhập hóa đơn lặp lại mỗi sáng thành một gói trợ lý có sẵn script Python và bộ test cô lập."},
+    {"id": "S-TR-02", "split": "train", "expected_trigger": true, "type": "natural_intent", "query": "Kiểm tra lại xem gói trợ lý mới tạo đã khóa chống ghi đè và khớp hợp đồng với hồ sơ văn phòng chưa."},
+    {"id": "S-TR-03", "split": "train", "expected_trigger": true, "type": "natural_intent", "query": "Tự soi lại xem thiết kế bộ công cụ của trợ lý hiện tại có chỗ nào đang để AI tự viết mã tạm lặp đi lặp lại không."},
+    {"id": "S-TR-04", "split": "train", "expected_trigger": true, "type": "natural_intent", "query": "Phân loại giúp anh xem yêu cầu nhắc lịch này nên giữ ở mức quy trình cố định hay nâng lên nhân sự AI tự chủ."},
+    {"id": "S-TR-05", "split": "train", "expected_trigger": true, "type": "natural_intent", "query": "Đóng gói bàn giao một nhân sự ảo mới xong khâu R&D để chuyển sang bộ phận nhân sự duyệt đưa vào danh bạ."},
+    {"id": "S-TR-06", "split": "train", "expected_trigger": true, "type": "natural_intent", "query": "Rà toàn kho kỹ năng xem có bản sao trùng ở thư mục cấu hình ngoài hoặc mô tả nào bị cắt xén ngân sách không."},
+    {"id": "S-TR-07", "split": "train", "expected_trigger": false, "type": "near_miss", "query": "Chấm điểm chất lượng bài viết blog chuẩn bị đăng fanpage xem có bị sáo rỗng hay sai số liệu không."},
+    {"id": "S-TR-08", "split": "train", "expected_trigger": false, "type": "near_miss", "query": "Viết nhanh một đoạn script dùng đúng một lần để đổi tên 20 bức ảnh trong thư mục tải về."},
+    {"id": "S-TR-09", "split": "train", "expected_trigger": false, "type": "near_miss", "query": "Cập nhật giúp anh mục lục Index.md cho thư mục tài liệu dự án mới tạo gọn gàng hơn."},
+    {"id": "S-TR-10", "split": "train", "expected_trigger": false, "type": "near_miss", "query": "Mở một Sprint mới trên hệ thống theo dõi công việc và sinh đủ 8 tệp hồ sơ khởi tạo."},
+    {"id": "S-TR-11", "split": "train", "expected_trigger": false, "type": "ood", "query": "Giải thích ngắn gọn sự khác nhau giữa API đồng bộ và bất đồng bộ trong Python."},
+    {"id": "S-TR-12", "split": "train", "expected_trigger": false, "type": "ood", "query": "Chiều nay 3 giờ nhắc tôi gọi điện cho đối tác dự án điện mặt trời."},
+    {"id": "S-HO-01", "split": "holdout", "expected_trigger": true, "type": "natural_intent", "query": "Trước khi đưa nhân sự ảo chăm sóc khách hàng vào chạy thật, chạy vòng thẩm định độc lập đa góc nhìn và kiểm chứng bằng mã giúp anh."},
+    {"id": "S-HO-02", "split": "holdout", "expected_trigger": true, "type": "natural_intent", "query": "Nâng cấp gói hướng dẫn cũ lên chuẩn mới, tách đường dẫn máy cá nhân ra khỏi gói dùng chung và gắn nhãn nền tảng."},
+    {"id": "S-HO-03", "split": "holdout", "expected_trigger": true, "type": "natural_intent", "query": "Tạo bộ khung quy trình chạy lịch tự động hằng ngày nhưng không cần dựng đủ 5 tệp văn phòng nặng nề."},
+    {"id": "S-HO-04", "split": "holdout", "expected_trigger": true, "type": "natural_intent", "query": "Kiểm tra lại tập câu thử nghiệm kích hoạt của gói này xem tỷ lệ bắt nhầm với các kỹ năng bên cạnh có cao không."},
+    {"id": "S-HO-05", "split": "holdout", "expected_trigger": false, "type": "near_miss", "query": "Thẩm định lại tài liệu đặc tả kiến trúc sản phẩm mới xem có đạt chuẩn PDCA và anti-slop chưa."},
+    {"id": "S-HO-06", "split": "holdout", "expected_trigger": false, "type": "near_miss", "query": "Cứu dữ liệu một thư mục bị di dời nhầm về khu cách ly và dọn dẹp rác trên ổ đĩa D."},
+    {"id": "S-HO-07", "split": "holdout", "expected_trigger": false, "type": "near_miss", "query": "Khởi tạo một plugin trọn bộ từ ý tưởng R&D lớn kèm 5 tổ nghiên cứu thị trường."},
+    {"id": "S-HO-08", "split": "holdout", "expected_trigger": false, "type": "ood", "query": "Tóm tắt nội dung email báo cáo doanh thu tuần vừa rồi gửi cho ban giám đốc."}
+  ]
+}

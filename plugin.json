@@ -1,0 +1,22 @@
+{
+  "name": "agent-skill-studio",
+  "displayName": "Agent Skill Studio",
+  "version": "1.0.0",
+  "description": "Self-contained AI Agent Architecture Advisor (/ai4all, AAIF 4x20 | 8-5-5) and Agent Skill Creator, Reflector & 8-Gate Auditor (/skill) with zero-dependency Python CLI.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use /ai4all blueprint mode to design a lightweight AI Agent from my workflow using IPO and AAIF 4x20 | 8-5-5",
+    "Use /ai4all diagnose mode to trace why my agent is slow, hallucinating, or overspending (1->N matrix)",
+    "Use /skill to scaffold a new portable AAIF skill with --dry-run and lint it with --strict-v5",
+    "Use /skill audit mode to run the 8-gate mechanical & reflection audit on a skill folder"
+  ],
+  "author": {
+    "name": "minhgssp",
+    "url": "https://github.com/minhgssp"
+  },
+  "homepage": "https://github.com/minhgssp/agent-skill-studio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/minhgssp/agent-skill-studio.git"
+  }
+}

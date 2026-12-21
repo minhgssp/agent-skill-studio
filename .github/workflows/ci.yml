@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install test dependencies
+        run: python -m pip install --upgrade pip pytest pyyaml
+
+      - name: Public safety & link integrity gate
+        run: python scripts/verify_public_safety.py --json
+
+      - name: Strict skill package lint
+        run: |
+          python skills/skill/scripts/lint_skill_package.py --path skills/skill --strict-v5
+          python skills/skill/scripts/lint_skill_package.py --path skills/ai4all --strict-v5
+
+      - name: SSOT boundary check
+        run: python skills/skill/scripts/ssot_leak_guard.py --paths README.md README.vi.md AGENTS.md skills/ --json
+
+      - name: Unit tests
+        run: |
+          pytest -p no:asyncio skills/skill/scripts/tests skills/skill/subskills/skill-agent-auditor/scripts/tests
+          pytest -p no:asyncio skills/skill/subskills/skill-creator/scripts/tests

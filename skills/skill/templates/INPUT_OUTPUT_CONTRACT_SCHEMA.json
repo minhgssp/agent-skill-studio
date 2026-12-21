@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AgenticCapabilityContractSchema",
+  "description": "JSON Schema hợp đồng chuẩn mực cho Đầu vào (Input) và Đầu ra (Output) của một Skill hoặc Workflow",
+  "type": "object",
+  "properties": {
+    "capability_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Định danh duy nhất của Skill hoặc Workflow (chữ thường gạch nối)"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^v[0-9]+\\.[0-9]+$",
+      "description": "Phiên bản của hợp đồng (ví dụ: v1.0, v2.1)"
+    },
+    "classification": {
+      "type": "string",
+      "enum": ["skill", "workflow", "agent", "hybrid_matryoshka"],
+      "description": "Phân loại bản thể học"
+    },
+    "inputs": {
+      "type": "object",
+      "required": ["payload_type", "schema_definition"],
+      "properties": {
+        "payload_type": { "type": "string", "enum": ["json", "markdown", "binary_file", "plain_text"] },
+        "schema_definition": { "type": "object" },
+        "required_fields": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "outputs": {
+      "type": "object",
+      "required": ["payload_type", "schema_definition"],
+      "properties": {
+        "payload_type": { "type": "string", "enum": ["json", "markdown", "binary_file", "plain_text"] },
+        "schema_definition": { "type": "object" },
+        "quality_threshold": { "type": "number", "minimum": 0.0, "maximum": 100.0 }
+      }
+    },
+    "guardrails": {
+      "type": "object",
+      "properties": {
+        "max_execution_time_seconds": { "type": "integer", "default": 60 },
+        "recursion_limit": { "type": "integer", "default": 5 },
+        "requires_human_approval": { "type": "boolean", "default": false },
+        "allowed_mutation_paths": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  },
+  "required": ["capability_id", "version", "classification", "inputs", "outputs"]
+}

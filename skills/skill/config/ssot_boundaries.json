@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Cross-project SSOT boundary config (only project owners may pin concrete version/node counts; external docs reference canonical names and links).",
+  "frozen_globs": [
+    "**/Archive/**",
+    "**/Archived/**",
+    "**/CHANGELOG*.md",
+    "**/.rollback/**",
+    "**/reports/**",
+    "**/tests/**",
+    "**/__pycache__/**",
+    "**/evals/**",
+    "**/examples/**"
+  ],
+  "projects": [
+    {
+      "id": "AAIF-BOK",
+      "canonical_name": "AAIF-BOK",
+      "canonical_link": "docs/framework/README.md",
+      "owner_roots": [
+        "docs/framework/**",
+        "skills/ai4all/**",
+        "skills/skill/SKILL.md",
+        "skills/skill/references/**",
+        "skills/skill/subskills/sipoc-agent-architect/**",
+        "skills/skill/config/ssot_boundaries.json",
+        "skills/skill/scripts/ssot_leak_guard.py",
+        "README.md",
+        "README.vi.md",
+        "AGENTS.md"
+      ],
+      "guarded_patterns": [
+        "4x20\\s*\\|\\s*8-5-5",
+        "4x11\\s*\\|\\s*8-5-5",
+        "4x11\\s*\\|\\s*7-5-5",
+        "\\b(?:279|270)\\s*nút\\b",
+        "\\b(?:702|658)\\s*cạnh\\b",
+        "AAIF-BOK\\s+[vV]4\\.[0-9]+",
+        "(?:khung|hệ khung)\\s+4x(?:11|20)"
+      ],
+      "suggested_fix": "Use canonical name 'AAIF-BOK' with a relative link to docs/framework/README.md"
+    }
+  ]
+}
